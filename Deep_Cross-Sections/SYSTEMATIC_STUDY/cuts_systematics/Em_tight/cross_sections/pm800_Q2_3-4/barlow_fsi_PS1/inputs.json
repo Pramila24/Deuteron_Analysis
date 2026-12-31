@@ -1,0 +1,15 @@
+{
+  "variation_file": "/w/hallc-scshelf2102/c-deuteron/pokhrelp/bc_corr_new_cuts/analysis_modular/outputs/multi_cut_study/Em_tight/cross_sections/pm800_Q2_3-4/Radiative_corr_cs_combined_pm800_wshmscut_gvill_input_file_Q2_3-4.root",
+  "nominal_file": "/w/hallc-scshelf2102/c-deuteron/pokhrelp/bc_corr_new_cuts/analysis_modular/outputs/multi_cut_study/nominal/cross_sections/pm800_Q2_3-4/Radiative_corr_cs_combined_pm800_wshmscut_gvill_input_file_Q2_3-4.root",
+  "histogram": "h_Xsec_fsi_data_rad_corrected_PS1",
+  "angles": "all",
+  "max_relative_error": null,
+  "formula": "(variation-nominal)/sqrt(abs(error_variation^2-error_nominal^2))",
+  "errors": "Stored ROOT errors; no additional covariance calculation",
+  "bin_centering_applied": false,
+  "bin_status_counts": {
+    "identical": 7,
+    "nonpositive_cross_section": 516,
+    "valid": 47
+  }
+}
