@@ -1,0 +1,12 @@
+{
+  "variation": "Em_loose",
+  "pm": 800,
+  "simc_variation": "Em_loose",
+  "inputs": [
+    "/w/hallc-scshelf2102/c-deuteron/pokhrelp/bc_corr_new_cuts/analysis_modular/outputs/multi_cut_study/Em_loose/cross_sections/pm800_Q2_3-4/Radiative_corr_cs_combined_pm800_wshmscut_gvill_input_file_Q2_3-4.root",
+    "/w/hallc-scshelf2102/c-deuteron/pokhrelp/bc_corr_new_cuts/analysis_modular/outputs/my_simc_cut_study/Em_loose/cuts_study_Q2_3-4/Em_n_cointime_mod/cross_sections/pm800_Q2_3-4/d2_pm800_jmlfsi_norad_xsec_output_wshmscoll_cut_diagnostics_gvill_input_file_Q2_3-4.root",
+    "/w/hallc-scshelf2102/c-deuteron/pokhrelp/bc_corr_new_cuts/analysis_modular/outputs/my_simc_cut_study/Em_loose/cuts_study_Q2_3-4/Em_n_cointime_mod/cross_sections/pm800_Q2_3-4/d2_pm800_jmlpwia_norad_xsec_output_wshmscoll_cut_diagnostics_gvill_input_file_Q2_3-4.root"
+  ],
+  "output": "/w/hallc-scshelf2102/c-deuteron/pokhrelp/bc_corr_new_cuts/analysis_modular/outputs/multi_cut_study/Em_loose/bc_diagnostics",
+  "status": "complete"
+}
