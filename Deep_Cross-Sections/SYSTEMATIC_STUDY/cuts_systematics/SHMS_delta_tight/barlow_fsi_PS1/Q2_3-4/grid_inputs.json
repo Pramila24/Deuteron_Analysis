@@ -1,0 +1,13 @@
+{
+  "variation": "SHMS_delta_tight",
+  "nominal": "nominal",
+  "histogram": "h_Xsec_fsi_data_rad_corrected_PS1",
+  "q2": "Q2_3-4",
+  "csv_files": {
+    "pm120": "/w/hallc-scshelf2102/c-deuteron/pokhrelp/bc_corr_new_cuts/analysis_modular/outputs/multi_cut_study/SHMS_delta_tight/cross_sections/pm120_Q2_3-4/barlow_fsi_PS1/gema_grid_data/barlow_bins.csv",
+    "pm580": "/w/hallc-scshelf2102/c-deuteron/pokhrelp/bc_corr_new_cuts/analysis_modular/outputs/multi_cut_study/SHMS_delta_tight/cross_sections/pm580_Q2_3-4/barlow_fsi_PS1/gema_grid_data/barlow_bins.csv",
+    "pm800": "/w/hallc-scshelf2102/c-deuteron/pokhrelp/bc_corr_new_cuts/analysis_modular/outputs/multi_cut_study/SHMS_delta_tight/cross_sections/pm800_Q2_3-4/barlow_fsi_PS1/gema_grid_data/barlow_bins.csv",
+    "pm900": "/w/hallc-scshelf2102/c-deuteron/pokhrelp/bc_corr_new_cuts/analysis_modular/outputs/multi_cut_study/SHMS_delta_tight/cross_sections/pm900_Q2_3-4/barlow_fsi_PS1/gema_grid_data/barlow_bins.csv"
+  },
+  "reference_layout": "https://github.com/gpvillegas/deuteron-analysis/blob/dd0f7eb7f54eddc85af895dc39a0cdb8746dfd43/SYSTEMATIC%20STUDIES/cut_systematics/Em_C/R_Barlow_Em_C.pdf"
+}
