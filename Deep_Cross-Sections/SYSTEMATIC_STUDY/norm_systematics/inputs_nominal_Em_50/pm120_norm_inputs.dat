@@ -1,0 +1,5 @@
+# Run-matched normalization inputs; see README.md for provenance and limitations.
+# avg_current: BCM1 uA (derived); charge: BCM1 mC; ptrig1_rate: kHz.
+#! run[i,0]/ hTrkEff[f,1]/ hTrkEff_err[f,2]/ eTrkEff[f,3]/ eTrkEff_err[f,4]/ avg_current[f,5]/ avg_current_err[f,6]/ charge[f,7]/ charge_err[f,8]/ tgtBoil_factor[f,9]/ tgtBoil_factor_err[f,10]/ tLT[f,11]/ tLT_err[f,12]/ ptrig1_rate[f,13]/
+20871 0.9751 0.0007 0.9881 0.0003 35.76586382001271 0.7153172764002542 98.398 1.96796 0.9826535560472939 0.0011106668488994448 1.0 0.00021 62.56
+20872 0.9767 0.0008 0.9881 0.0004 35.28504533115796 0.7057009066231592 71.758 1.43516 0.9828867530143884 0.001095735596054656 1.0 0.00029 61.7

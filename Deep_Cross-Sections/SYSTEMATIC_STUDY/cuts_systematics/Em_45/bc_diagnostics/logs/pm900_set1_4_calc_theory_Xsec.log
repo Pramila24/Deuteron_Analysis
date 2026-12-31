@@ -1,0 +1,9 @@
+['/w/hallc-scshelf2102/c-deuteron/pokhrelp/bc_corr_new_cuts/cuts_study_Q2_3-4/Em_n_cointime_mod/bc_diagnostics/theory_xsec/calc_theory_Xsec.py', '900', '1', '/w/hallc-scshelf2102/c-deuteron/pokhrelp/bc_corr_new_cuts/analysis_modular/outputs/multi_cut_study/Em_45/bc_diagnostics/.bc_pm900_bn5ula3u/theory_xsec', 'JRA']
+ start loading the data grid...
+ interpolate data from : deut_laget/pwia/                                  
+ using binary grid : deut_laget/pwia/grid.bin
+ end of data grid load !
+ start loading the data grid...
+ interpolate data from : deut_laget/pfsi/                                  
+ using binary grid : deut_laget/pfsi/grid.bin
+ end of data grid load !

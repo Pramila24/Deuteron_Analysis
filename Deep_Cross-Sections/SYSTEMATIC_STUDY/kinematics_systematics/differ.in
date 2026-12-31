@@ -1,0 +1,11 @@
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.077634 , 0., 8539.933219 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+61.599211, 5.307739 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10539.831161 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0

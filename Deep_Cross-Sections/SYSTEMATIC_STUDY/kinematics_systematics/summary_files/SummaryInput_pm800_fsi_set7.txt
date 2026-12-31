@@ -1,0 +1,732 @@
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.591300 , 0., 9157.161727 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+57.469202, 1.154152 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10541.167259 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.685119 , 0., 9144.324317 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+57.628883, 1.313086 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10541.951180 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+10.899601 , 0., 9195.491805 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+57.517401, 1.143556 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10541.561127 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.072483 , 0., 9170.041099 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+57.743402, 1.647665 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10541.309357 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.262125 , 0., 9142.316833 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+57.966550, 2.070247 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10541.050911 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.428083 , 0., 9115.163817 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+58.227545, 2.534507 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10540.968895 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.532042 , 0., 9091.901794 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+58.576410, 3.163880 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10540.708542 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.601626 , 0., 9071.678176 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+58.957058, 3.889788 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10540.384293 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.651333 , 0., 9052.661911 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+59.298116, 4.732322 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10540.091515 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.696121 , 0., 9033.924117 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+59.575084, 5.634414 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10539.963722 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.728768 , 0., 9015.899673 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+59.634223, 6.886030 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10539.834023 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.771133 , 0., 8993.860260 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+59.449916, 8.366104 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10539.977074 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.808210 , 0., 8972.143188 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+59.644178, 9.098294 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10539.871216 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.840229 , 0., 8950.819030 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+60.081404, 9.316192 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10539.645195 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.927235 , 0., 8916.564956 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+57.349868, 13.075183 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10541.046143 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.933399 , 0., 8893.603339 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+59.790511, 11.388625 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10538.829803 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+10.776635 , 0., 9177.752509 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+57.582488, 1.351536 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10541.777611 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+10.872874 , 0., 9145.847335 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+57.876455, 1.851460 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10541.238785 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+10.970711 , 0., 9116.319671 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+58.199993, 2.424926 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10541.081429 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.074925 , 0., 9085.941329 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+58.506887, 2.954513 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10540.758133 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.179279 , 0., 9054.098143 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+58.777942, 3.414369 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10540.522575 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.278028 , 0., 9022.132888 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+59.004558, 3.949621 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10540.387154 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.363461 , 0., 8988.129630 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+59.181601, 4.514245 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10540.201187 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.440523 , 0., 8952.405944 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+59.315243, 5.069066 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10540.076256 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.505662 , 0., 8915.641800 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+59.396071, 5.687506 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10539.962769 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.560233 , 0., 8877.023712 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+59.456041, 6.237220 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10539.902687 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.606470 , 0., 8837.717071 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+59.496070, 6.768305 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10539.861679 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.651948 , 0., 8795.555130 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+59.522376, 7.162543 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10539.858818 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.693196 , 0., 8752.790466 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+59.552280, 7.489252 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10539.813995 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.726135 , 0., 8709.210411 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+59.585198, 7.753470 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10539.679527 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.758748 , 0., 8665.283218 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+59.608540, 7.974203 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10539.802551 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.783607 , 0., 8621.642128 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+59.631656, 8.186971 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10539.622307 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.803602 , 0., 8578.910843 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+59.660657, 8.392304 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10539.645195 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.818049 , 0., 8538.167015 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+59.715919, 8.588319 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10539.547920 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.829958 , 0., 8499.362008 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+59.774391, 8.832538 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10539.544106 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+10.734206 , 0., 9087.739006 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+57.501153, 1.340129 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10541.215897 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+10.801060 , 0., 9060.265555 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+57.762710, 1.928563 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10541.284561 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+10.861498 , 0., 9027.660384 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+58.027306, 2.267109 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10541.165352 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+10.913251 , 0., 8992.768302 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+58.262656, 2.646767 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10540.985107 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+10.968338 , 0., 8954.744353 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+58.437954, 3.011492 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10540.778160 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.017058 , 0., 8916.215911 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+58.586908, 3.358030 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10540.694237 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.059368 , 0., 8876.476303 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+58.710388, 3.649457 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10540.580750 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.099949 , 0., 8836.275116 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+58.818640, 3.901844 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10540.472031 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.141805 , 0., 8795.212761 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+58.897037, 4.162027 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10540.412903 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.176929 , 0., 8756.238952 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+58.991123, 4.453106 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10540.321350 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.212288 , 0., 8719.428077 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+59.102665, 4.796493 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10540.186882 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.247742 , 0., 8683.359161 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+59.221858, 5.121175 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10540.102959 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.277580 , 0., 8647.571579 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+59.337775, 5.445032 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10540.047646 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.307617 , 0., 8611.435905 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+59.435599, 5.791400 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10539.904594 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.321849 , 0., 8575.849548 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+59.552995, 6.077831 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10539.715767 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.331293 , 0., 8539.759651 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+59.651336, 6.339431 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10539.773941 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.324145 , 0., 8503.665939 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+59.750625, 6.580675 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10539.699554 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+11.300393 , 0., 8467.688576 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+59.869076, 6.750570 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10539.610863 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+10.669265 , 0., 8873.043075 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+57.384159, 1.157560 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10543.766022 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+10.687465 , 0., 8839.926734 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+57.455147, 1.317118 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10541.700363 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+10.703106 , 0., 8802.168861 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+57.529540, 1.754846 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10541.598320 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+10.712844 , 0., 8761.163726 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+57.581334, 1.785211 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10541.380882 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+10.713389 , 0., 8719.207779 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+57.638566, 1.794863 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10541.460991 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+10.696440 , 0., 8682.876602 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+57.685935, 2.057782 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10541.403770 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+10.671909 , 0., 8647.722260 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+57.806750, 2.093880 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10540.863991 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
+theta_e, phi_e, final electron energy, second line:step sizes in mr and MeV 
+10.630072 , 0., 8615.376488 
+1.,1.,0.1
+theta_p, phi_p (dont change sign for other side) theta=hor, phi = vert 
+57.906213, 2.242715 
+1.,1.
+theta_b, phi_b, Incident Energy (theta = vertical, phi = hor !)
+0., 0., 10540.198326 
+1., 1., 0.1 
+omega independent of E i=1 (energy loss), i=0 otherwise 
+0
+----------------------------------------------------------------------------------
